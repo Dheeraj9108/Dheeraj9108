@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Dheeraj9108
+- 👋 Hi, I’m Dheeraj
 - 👀 I’m interested in Programming
-- 🌱 I’m currently learning Next.js
+- 🌱 I’m currently learning AI
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me :- https://www.linkedin.com/in/dheeraj-poojary-925737205/
 
